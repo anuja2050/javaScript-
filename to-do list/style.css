@@ -1,0 +1,98 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0808;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    padding-top: 50px;
+}
+
+/* Container */
+.todo-container {
+   background: linear-gradient(to bottom right, #700537, #34082a);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 400px;
+    margin-top: 40px;
+}
+
+/* Heading */
+.todo-container h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+/* Input section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.todo-input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    background-color: #cf88b7;
+}
+
+.add-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #aa1a7a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: #f5cfed;
+}
+
+/* To-Do list */
+.todo-list {
+    list-style: none;
+}
+
+.todo-item {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #b5759c;
+    border-radius: 5px;
+}
+ul li {
+    position: relative; 
+    width: 100%;/* Add this */
+    top: 5px;
+}
+
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 1px;
+    width: 40px;
+    height: 20px;
+    font-size:22px ;
+    color: #0a0808;
+    /* line-height: 40px; */
+    text-align: center;
+}
+
+ul li span:hover{
+    background: #333;
+}

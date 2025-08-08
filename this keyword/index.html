@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Static Form with Cards</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Add User Info</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter name" required>
+      </div>
+      <div class="form-group">
+        <label for="role">Role:</label>
+        <input type="text" id="role" name="role" placeholder="Enter role" required>
+      </div>
+      <div class="form-group">
+        <label for="info">Info:</label>
+        <input type="text" id="info" name="info" placeholder="Short description" required>
+      </div>
+      <div class="form-group">
+        <label for="url">Profile URL:</label>
+        <input type="url" id="url" name="url" placeholder="https://example.com" required>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <div class="cards-container">
+    <!-- Static card examples -->
+    <div class="card">
+      <h3>Amit Sharma</h3>
+      <p>Role: Developer</p>
+      <p>Info: Frontend expert with 5 years experience.</p>
+      <a href="https://example.com">Visit Profile</a>
+    </div>
+
+    <div class="card">
+      <h3>Priya Mehta</h3>
+      <p>Role: Designer</p>
+      <p>Info: Passionate UI/UX designer.</p>
+      <a href="https://example.com">Visit Profile</a>
+    </div>
+  </div>
+
+</body>
+</html>

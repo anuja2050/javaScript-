@@ -1,0 +1,102 @@
+/* Add this inside a <style> tag in <head> or link as style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+     background-color: rgb(10, 16, 19);
+    color: rgb(3, 1, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: linear-gradient(to top right, #6dd5fa, #091c29);
+   
+    /* background: rgba(234, 235, 228, 0.1); */
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(46, 44, 44, 0.25);
+    width: 300px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    margin-bottom: 20px;
+    outline: none;
+    background-color: #9fc6e0;
+}
+
+button {
+    background-color: #3498db;
+    border: none;
+    color: rgb(36, 13, 211);
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.weather-info {
+    margin-top: 5px;
+    font-size: 18px;
+   /* background: linear-gradient(to top right, #b1c5cc, #0e92ea); */
+   border-radius: 10px;
+}
+
+.weather-icon {
+    width: 50px;
+    margin: 10px auto;
+}
+
+ .weather-img {
+      width: 50px;
+      margin-top: 10px;
+    }
+
+    .weather-info h1{
+
+        font-size: 35px;
+        font-weight: 500;
+        color: #e7eef2;
+    }
+
+     .weather-info h3{
+
+        font-size: 20px;
+        font-weight: 400;
+        margin-top: -10px;
+         color: #d3d7da;
+    }
+    .details{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+        margin-top: 50px;
+    }
+
+    .col img{
+        width: 40px;
+        margin-top: 10px;
+    }
